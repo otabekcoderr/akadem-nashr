@@ -23,6 +23,9 @@ button {
   cursor: pointer;
 }
 
+.blue{
+    background-color: #3E67AC !important;
+}
 .nav-wrapper {
   padding-top: 16px;
   padding-bottom: 16px;
