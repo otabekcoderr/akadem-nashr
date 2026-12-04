@@ -2,7 +2,7 @@ import contentBookImg from "../assets/content-book-img.png";
 import Button from "./Buttons";
 function Header() {
   return (
-    <header>
+    <header id="bosh_sahifa">
       <nav className="nav-wrapper container">
         <div className="nav-logo">
           <img
